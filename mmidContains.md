@@ -12,7 +12,7 @@
 | invert | i, 逆転 | trueとfalseの逆転を行うか | false |
 
 # Examples
-オフハンドアイテムのmmidに`7_fa`が含まれていた場合，trueを返します．
+オフハンドアイテムのMMIDに`7_fa`が含まれていた場合，trueを返します．
 ```yml
  Conditions:
  - mmidContains{mmid="7_fa";oh=true}
