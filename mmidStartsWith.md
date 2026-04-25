@@ -12,7 +12,7 @@
 | invert | i, 逆転 | trueとfalseの逆転を行うか | false |
 
 # Examples
-オフハンドアイテムのmmidが'cl6_'で始まっていた場合，trueを返します．
+オフハンドアイテムのMMIDが'cl6_'で始まっていた場合，trueを返します．
 ```yml
  Conditions:
  - mmidStartsWith{mmid="cl6_";oh=true}
