@@ -22,12 +22,12 @@
 | `<=` |
 
 # Examples
-<skill.var.damage-type>がFIREだった場合，trueを返します
+<skill.var.damage-type>がFIREだった場合，trueを返します．
 ```yml
  Conditions:
  - valCompare{val1=<skill.var.damage-type>;val2=FIRE;op===}
 ```
-casterのHP最大値が40以下だった場合，trueを返します
+casterのHP最大値が40以下だった場合，trueを返します．
 ```yml
  Conditions:
  - valCompare{val1=<caster.mhp>;val2=40;op=<=}
