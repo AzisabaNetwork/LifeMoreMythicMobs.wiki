@@ -7,12 +7,12 @@
 | invert | i, 逆転 | trueとfalseの反転を行うか | false |
 
 # Examples
-弓の引き絞り具合が8割を超えたらtrueを返す
+弓の引き絞り具合が8割を超えたらtrueを返します
 ```yml
  Conditions:
  - BowTension{val=>0.8}
 ```
-引き絞ってからすぐの場合trueを返す
+引き絞ってからすぐの場合trueを返します
 ```yml
  Conditions:
  - BowTension{val=<0.2}
