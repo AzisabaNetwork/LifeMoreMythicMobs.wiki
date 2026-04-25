@@ -22,7 +22,7 @@
 | uniform | uni, u | パーティクルを均等な間隔で表示するか | true |
 
 # Examples
-なんかいい感じにパーティクルを描画します
+なんかいい感じにパーティクルを描画します．
 ```yml
  Skills:
  - pvr{c=#000000;a=1;r=3;points=40;rotz=10;rotx=90;roty=0;syo=0.5}
