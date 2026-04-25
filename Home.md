@@ -2,8 +2,8 @@ LifeMoreMythicMobsのWikiです．
 このプラグインで追加されたスキル群の説明をまとめています．
 確認したい機能をクリックすることで，詳細な説明を確認することができます．
 
-##  ページ一覧
-### Conditions
+# ページ一覧
+## Conditions
 BowTension
 CompareValues
 DayOfWeek
@@ -18,7 +18,7 @@ realtime
 serverEquals
 varNotEquals
 
-### Mechanics
+## Mechanics
 fakeSoundDistortion
 fakeWorldBorder
 MMLuckEval
