@@ -1,6 +1,9 @@
 # Description
-指定された演算に基づいて、二つの値を比較します。  
-比較はvalue1とvalue2の間で行われます。基本的にwikiと変わらないはずなので[詳細はwikiからどうぞ](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/skills/conditions/CompareValues)
+指定された演算に基づいて，二つの値を比較します．
+ 
+比較はvalue1とvalue2の間で行われます．
+
+基本的にwikiと変わらないはずなので，詳細は[wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/skills/conditions/CompareValues)からどうぞ
 # Attributes
 | Attribute | Aliases | Description | Default |
 | :-- | :-- | :-- | :-- |
@@ -19,18 +22,18 @@
 | `<=` |
 
 # Examples
-<skill.var.damage-type>がFIREだった場合、trueを返す
+<skill.var.damage-type>がFIREだった場合，trueを返す
 ```yml
  Conditions:
  - valCompare{val1=<skill.var.damage-type>;val2=FIRE;op===}
 ```
+casterのHP最大値が40以下だった場合，trueを返す
 ```yml
  Conditions:
  - valCompare{val1=<caster.mhp>;val2=40;op=<=}
 ```
-> casterのHP最大値が40以下だった場合、trueを返す
 
-## Aliases
+# Aliases
 - valCompare
 - valCompares
 - compareValue
