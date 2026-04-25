@@ -1,5 +1,5 @@
 # Description
-対象のプレイヤーが特定のスロットに所持しているアイテムのmmidに，指定された文字列が含まれているかをチェックします．
+対象のプレイヤーが特定のスロットに所持しているアイテムのMMIDに，指定された文字列が含まれているかをチェックします．
 
 # Attributes
 | Attribute | Aliases | Description | Default |
