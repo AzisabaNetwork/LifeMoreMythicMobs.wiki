@@ -4,7 +4,7 @@ LifeMoreMythicMobsのWikiです．
 
 # ページ一覧
 ## Conditions
-BowTension
+[BowTension](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/BowTension)
 CompareValues
 DayOfWeek
 HasEmptyInventorySlot
