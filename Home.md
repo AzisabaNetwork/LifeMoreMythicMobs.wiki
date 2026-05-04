@@ -45,8 +45,8 @@ LifeMoreMythicMobsのWikiです．
 | [VarReplaceRegex](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/VarReplaceRegex) | 正規表現に基づいて変数内の文字列を置換します。 |
 | [newrandomskill](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/newRandomSkill) | 設定された重みに基づいて、リストからランダムに1つのスキルを発動させます。 |
 | [ondeathaura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/onDeathAura) | ターゲットに監視用オーラを付与し、死亡時または時間切れ時に指定スキルを発動させます。 |
-| [varonswingaura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnSwing) | クリックアクション（空振り/ブロック使用）に反応して指定スキルを発動するオーラを付与します。 |
-| [varonuse](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnUse) | クリックアクション（空振り/ブロック使用）に反応して指定スキルを発動するオーラを付与します。 |
+| [varonswingaura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnSwing) | Swingに反応して指定スキルを発動するオーラを付与します。 |
+| [varonuse](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnUse) | Useに反応して指定スキルを発動するオーラを付与します。 |
 
 ## Conditions
 具体的なConditionの記述法は[MythicMobs Wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions)を参照してください。
