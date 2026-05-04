@@ -14,6 +14,7 @@
 LockHotbarSkill:
   Skills:
     - lockinventory{s=0-8,40;d=200} @Target
+```
 
 # Aliases
 - LockInv
