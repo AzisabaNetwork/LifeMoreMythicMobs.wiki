@@ -28,9 +28,9 @@ LifeMoreMythicMobsのWikiです．
 | [setFirstPersonView](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/setFirstPersonView) | プレイヤーの視点を指定した座標へ強制的に移動させます。 |
 | [fakeWorldBorder](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/fakeWorldBorder) | プレイヤーに対して仮想のワールドボーダーを表示します。 |
 | [skyRotation](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/skyRotation) | 空の回転（時間経過）を高速で変化させます。 |
-| [fakeblock](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/fakeBlock) | 詠唱者の視界にのみ、指定座標のブロックを別の種類として一時的に表示させます。 |
-| [lockinventory](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/lockInventory) | ターゲットのインベントリの特定スロットをロックし、アイテムの移動を無効化します。 |
-| [modifyattribute](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/modifyAttribute) | ターゲットの特定の属性（Attribute）を指定時間だけ一時的に変更します。 |
+| [fakeBlock](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/fakeBlock) | 詠唱者の視界にのみ、指定座標のブロックを別の種類として一時的に表示させます。 |
+| [lockInventory](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/lockInventory) | ターゲットのインベントリの特定スロットをロックし、アイテムの移動を無効化します。 |
+| [modifyAttribute](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/modifyAttribute) | ターゲットの特定の属性（Attribute）を指定時間だけ一時的に変更します。 |
 
 ## Meta Mechanics
 特別な高度な機能を持ち、主に他のスキルを呼び出したり、変数を操作したりするために使用されます。
@@ -43,10 +43,10 @@ LifeMoreMythicMobsのWikiです．
 | [VarSubstring](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/VarSubstring) | 変数内の文字列から指定した範囲を抽出します。 |
 | [VarExtractNumber](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/VarExtractNumber) | 変数内の文字列から数値部分のみを抽出します。 |
 | [VarReplaceRegex](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/VarReplaceRegex) | 正規表現に基づいて変数内の文字列を置換します。 |
-| [newrandomskill](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/newRandomSkill) | 設定された重みに基づいて、リストからランダムに1つのスキルを発動させます。 |
-| [ondeathaura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/onDeathAura) | ターゲットに監視用オーラを付与し、死亡時または時間切れ時に指定スキルを発動させます。 |
-| [varonswing](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnSwing) | Swingに反応して指定スキルを発動するオーラを付与します。 |
-| [varonuse](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnUse) | Useに反応して指定スキルを発動するオーラを付与します。 |
+| [newRandomSkill](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/newRandomSkill) | 設定された重みに基づいて、リストからランダムに1つのスキルを発動させます。 |
+| [onDeathAura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/onDeathAura) | ターゲットに監視用オーラを付与し、死亡時または時間切れ時に指定スキルを発動させます。 |
+| [varOnSwing](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnSwing) | Swingに反応して指定スキルを発動するオーラを付与します。 |
+| [varOnUse](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnUse) | Useに反応して指定スキルを発動するオーラを付与します。 |
 
 ## Conditions
 具体的なConditionの記述法は[MythicMobs Wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions)を参照してください。
