@@ -30,7 +30,7 @@ LifeMoreMythicMobsのWikiです．
 | [skyRotation](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/skyRotation) | 空の回転（時間経過）を高速で変化させます。 |
 | [fakeBlock](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/fakeBlock) | 詠唱者の視界にのみ、指定座標のブロックを別の種類として一時的に表示させます。 |
 | [lockInventory](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/lockInventory) | ターゲットのインベントリの特定スロットをロックし、アイテムの移動を無効化します。 |
-| [modifyAttribute](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/modifyAttribute) | ターゲットの特定の属性（Attribute）を指定時間だけ一時的に変更します。 |
+| [modifyPlayerAttribute](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/modifyPlayerAttribute) | ターゲットの特定の属性（Attribute）を指定時間だけ一時的に変更します。 |
 
 ## Meta Mechanics
 特別な高度な機能を持ち、主に他のスキルを呼び出したり、変数を操作したりするために使用されます。
