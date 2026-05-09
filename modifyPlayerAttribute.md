@@ -17,8 +17,8 @@
 ```yml
 HealthBoostSkill:
   Skills:
-    - modifyattribute{t=MAX_HEALTH;a=50;d=200;n=health_boost_buff} @Target
+    - modifyplayerattribute{t=MAX_HEALTH;a=50;d=200;n=health_boost_buff} @Target
 ```
 
 # Aliases
-- modAttribute
+- modPAttribute
