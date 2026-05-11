@@ -15,5 +15,5 @@
 ```yml
  Skills:
  - SetVarLoreLine{var=caster.cl7_ohItemLore;sc=true;line=1;slot=MAINHAND}
- - VarSubstring{from=caster.testVar;to=caster.extractedVar;l=true}
+ - VarExtractNumber{from=caster.cl7_ohItemLore;to=caster.extractedVar;l=true}
 ```
