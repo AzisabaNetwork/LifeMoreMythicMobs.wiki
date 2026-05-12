@@ -48,6 +48,9 @@ LifeMoreMythicMobsのWikiです．
 | [onKillAura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/onKillAura) | ターゲットに監視用オーラを付与し、キル時または時間切れ時に指定スキルを発動させます。 |
 | [varOnSwing](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnSwing) | Swingに反応して指定スキルを発動するオーラを付与します。 |
 | [varOnUse](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnUse) | Useに反応して指定スキルを発動するオーラを付与します。 |
+| [RemoveCustomAura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/RemoveCustomAura) | lmmmで追加されたオーラを解除します |
+| [ChangeItemNBT](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/ChangeItemNBT) | ItemにNBTタグを追加します |
+| [GetItemNBT](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/GetItemNBT) | ItemのNBTタグを取得します |
 
 ## Conditions
 具体的なConditionの記述法は[MythicMobs Wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions)を参照してください。
