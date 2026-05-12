@@ -20,3 +20,7 @@
 LifeStealAura:
   Skills:
     - onkillaura{n=lifesteal_aura;ok=HealCasterSkill;d=200} @Target
+```
+
+# Aliases
+- onKill
