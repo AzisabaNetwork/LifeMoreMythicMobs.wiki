@@ -7,7 +7,7 @@
 ### Attributes
 | Attribute | Aliases | Description | Default |
 |:----------|:--------|:-------------|:--------|
-| auraName | n | オーラの内部的な識別名 | kill_aura |
+| auraName | aura, n | オーラの内部的な識別名 | kill_aura |
 | onKill | ok | ターゲットが他のエンティティをキルした時に発動するスキル名 | (空) |
 | onEnd     | oe      | オーラの持続時間が終了した時に発動するスキル名 | (空)      |
 | onTick     | ot      | 一定の間隔で特定のスキルを繰り返し実行する | (空)      |
