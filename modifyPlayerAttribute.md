@@ -10,6 +10,10 @@
 | duration  | d       | 変更を維持する時間 (Tick) | 100     |
 | type      | t, attribute | 変更する属性の種類（例: `MAX_HEALTH`, `ATTACK_DAMAGE`）。先頭の`GENERIC_`は省略可能です。 | GENERIC_ARMOR |
 | auraName  | aura, n       | 効果の内部的な識別名。 | attr_mod|
+| onEnd     | oe      | オーラの持続時間が終了した時に発動するスキル名 | (空)      |
+| onTick     | ot      | 一定の間隔で特定のスキルを繰り返し実行する | (空)      |
+| tickInterval     | ti | onTickのintervalを指定 | 1      |
+| capAtZero | cap, c | 最終的な値が0未満にならないように保護する | true |
 | fixed     | fix, f       | `true`の場合、最終的な属性値が`amount`の値と一致するように変更します。`false`の場合は現在の値に加算します。 | false   |
 
 # Examples
