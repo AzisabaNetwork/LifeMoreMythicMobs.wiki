@@ -6,18 +6,18 @@
 # Attributes
 | Attribute | Aliases | Description | Default |
 |:----------|:--------|:-------------|:--------|
-| amount    | a       | 属性の変更量。プレースホルダーに対応しています。 | 0.0     |
+| amount    | a       | 属性の変更量。プレースホルダーに対応しています。+, -, %を指定する事が出来ます。 | 0.0     |
 | duration  | d       | 変更を維持する時間 (Tick) | 100     |
 | type      | t, attribute | 変更する属性の種類（例: `MAX_HEALTH`, `ATTACK_DAMAGE`）。先頭の`GENERIC_`は省略可能です。 | GENERIC_ARMOR |
-| auraName  | n       | 効果の内部的な識別名。 | attr_mod|
-| fixed     | f       | `true`の場合、最終的な属性値が`amount`の値と一致するように変更します。`false`の場合は現在の値に加算します。 | false   |
+| auraName  | aura, n       | 効果の内部的な識別名。 | attr_mod|
+| fixed     | fix, f       | `true`の場合、最終的な属性値が`amount`の値と一致するように変更します。`false`の場合は現在の値に加算します。 | false   |
 
 # Examples
-> ターゲットの最大体力を10秒間（200Tick）、50増加させます。
+> ターゲットの最大体力を10秒間（200Tick）、50に固定します
 ```yml
 HealthBoostSkill:
  Skills:
- - modifyplayerattribute{t=MAX_HEALTH;a=50;d=200;n=health_boost_buff} @Target
+ - modifyplayerattribute{t=MAX_HEALTH;a=50;d=200;n=health_boost_buff;fixed=true} @Target
 ```
 > 敵の移動速度を 30% 低下させ、0未満にならないようにする
 ```yml
