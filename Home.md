@@ -45,6 +45,7 @@ LifeMoreMythicMobsのWikiです．
 | [VarReplaceRegex](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/VarReplaceRegex) | 正規表現に基づいて変数内の文字列を置換します。 |
 | [newRandomSkill](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/newRandomSkill) | 設定された重みに基づいて、リストからランダムに1つのスキルを発動させます。 |
 | [onDeathAura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/onDeathAura) | ターゲットに監視用オーラを付与し、死亡時または時間切れ時に指定スキルを発動させます。 |
+| [onKillAura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/onKillAura) | ターゲットに監視用オーラを付与し、死亡時または時間切れ時に指定スキルを発動させます。 |
 | [varOnSwing](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnSwing) | Swingに反応して指定スキルを発動するオーラを付与します。 |
 | [varOnUse](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varOnUse) | Useに反応して指定スキルを発動するオーラを付与します。 |
 
