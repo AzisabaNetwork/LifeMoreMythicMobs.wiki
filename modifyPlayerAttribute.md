@@ -16,9 +16,34 @@
 > ターゲットの最大体力を10秒間（200Tick）、50増加させます。
 ```yml
 HealthBoostSkill:
-  Skills:
-    - modifyplayerattribute{t=MAX_HEALTH;a=50;d=200;n=health_boost_buff} @Target
+ Skills:
+ - modifyplayerattribute{t=MAX_HEALTH;a=50;d=200;n=health_boost_buff} @Target
 ```
+> 敵の移動速度を 30% 低下させ、0未満にならないようにする
+```yml
+SlownessAura:
+ Skills:
+ - modifyAttribute{t=MOVEMENT_SPEED;a=-30%;d=100;c=true} @target
+```
+> 攻撃力を 1.5倍 (+50%) にするバフ
+```yml
+PowerBoost:
+ Skills:
+ - modifyAttribute{t=ATTACK_DAMAGE;a=+50%;d=200} @self
+```
+> 現在の移動速度を 0.1 上乗せし、かつ 0 未満にならないように保護（デバフ時などに有効）
+```yml
+BuffSpeed:
+ Skills:
+ - modifyAttribute{t=MOVEMENT_SPEED;a=+0.1;d=200;c=true} @self
 
+```
+> 現在の防御力(ARMOR)を半分削る（相対減算）
+```yml
+DebuffArmor:
+ Skills:
+ - setVar{var=caster.half_armor;val="<caster.armor>/2"}
+ - modifyAttribute{t=ARMOR;a=-<caster.var.half_armor>;d=100;c=true} @target
+```
 # Aliases
 - modPAttribute
