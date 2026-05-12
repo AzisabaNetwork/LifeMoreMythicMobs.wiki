@@ -9,7 +9,9 @@
 | amount    | a       | 阻害する量 / 割合の場合は%、固定値の場合は整数 | 100%    |
 | onStart   | oS      | オーラが付与されたら発火              |         |
 | onHeal    | oH      | ヒールされたら発火                 |         |
-| onEnd     | oE      | オーラの効果時間が終わったら発火          |         |
+| onEnd     | oe      | オーラの持続時間が終了した時に発動するスキル名 | (空)      |
+| onTick     | ot      | 一定の間隔で特定のスキルを繰り返し実行する | (空)      |
+| tickInterval     | ti | onTickのintervalを指定 | 1      |
 
 # Examples
 @targetのプレイヤーを絶対に回復させない害悪攻撃
