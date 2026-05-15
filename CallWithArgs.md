@@ -24,3 +24,6 @@ Generic_Impact_Skill:
   Skills:
   - message{m="&b[理式] &f<skill.var.msg>"} @self
   - damage{a="<skill.var.damage>"} @target
+```
+# Aliases
+- callArgs
