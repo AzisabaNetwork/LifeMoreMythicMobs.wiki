@@ -14,7 +14,7 @@
 # Examples
 1秒間（20tick）かけて，変数 `caster.power` を 0.0 から 10.0 まで増加させながら，その値に応じたダメージと演出を発生させます．
 ```yml
-理式・出力漸増放射:
+Logic_Laser:
   Skills:
     - dispatchVariable{s=Logic_Laser_Tick;st=0;ed=10;d=20;v=caster.power} @self
 
