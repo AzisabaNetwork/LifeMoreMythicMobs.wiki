@@ -34,3 +34,6 @@ Logic_Ray_Explode:
   Skills:
     - effect:particles{p=hugeexplosion;a=1} @trigger
     - sound{s=entity.generic.explode;p=2} @trigger
+```
+# Aliases
+- bRaytrace
