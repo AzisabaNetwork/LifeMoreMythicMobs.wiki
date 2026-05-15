@@ -14,3 +14,6 @@ test:
   Skills:
   # 変数の中身によって実行されるスキルが動的に決まる
   - dispatchVariable{p="Skill_<caster.var.logic_type>"} @target
+```
+# Aliases
+- disVarSkill
