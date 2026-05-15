@@ -17,3 +17,6 @@
 持続エリアサンプル:
   Skills:
   - pZone{r=5;d=200;oe=Gas_Enter;os=Gas_Tick;ol=Gas_Leave} @targetLocation
+```
+# Aliases
+- perZone
