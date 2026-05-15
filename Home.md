@@ -54,7 +54,7 @@ LifeMoreMythicMobsのWikiです．
 | [RemoveCustomAura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/RemoveCustomAura) | lmmmで追加されたオーラを解除します |
 | [ChangeItemNBT](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/ChangeItemNBT) | ItemにNBTタグを追加します |
 | [GetItemNBT](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/GetItemNBT) | ItemのNBTタグを取得します |
-| [DispatchVariable](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/DispatchVariable) | 変数の値によって実行するスキルを動的に切り替えます． |
+| [DispatchVariableSkill](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/DispatchVariableSkill) | 変数の値によって実行するスキルを動的に切り替えます． |
 | [CallWithArgs](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/callWithArgs) | 指定したスキルに対して，引数を変数として渡しながら実行します． |
 
 ## Conditions
