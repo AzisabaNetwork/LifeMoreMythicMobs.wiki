@@ -18,7 +18,7 @@ $$\vec{v'} = \vec{v} - 2(\vec{v} \cdot \vec{n})\vec{n}$$
 # Examples
 壁で最大 5 回まで反射し，敵に当たると爆発する魔導弾の例です．
 ```yml
-理式・跳弾魔導弾:
+testRaytrace:
   Skills:
     - bounceRay{
         mr=50; mb=5; s=0.2; a=15;
