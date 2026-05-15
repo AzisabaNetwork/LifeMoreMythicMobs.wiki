@@ -31,9 +31,9 @@ LifeMoreMythicMobsのWikiです．
 | [fakeBlock](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/fakeBlock) | 詠唱者の視界にのみ、指定座標のブロックを別の種類として一時的に表示させます。 |
 | [lockInventory](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/lockInventory) | ターゲットのインベントリの特定スロットをロックし、アイテムの移動を無効化します。 |
 | [modifyPlayerAttribute](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/modifyPlayerAttribute) | ターゲットの特定の属性（Attribute）を指定時間だけ一時的に変更します。 |
-| [lShape](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/lShape) | 数式や形状に基づいてパーティクルを瞬時に描画します。 |
-| [bounceRay](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/bounceRay) | ブロックに当たると反射し，エンティティに当たるとスキルを発動するレイキャストを射出します． |
-| [pZone](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/pZone) | 指定座標に持続的な空間を作成し，進入・滞在・退出のタイミングでスキルを実行します． |
+| [ShapeRenderer](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/ShapeRenderer) | 数式や形状に基づいてパーティクルを瞬時に描画します。 |
+| [BouncingRaytrace](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/BouncingRaytrace) | ブロックに当たると反射し，エンティティに当たるとスキルを発動するレイキャストを射出します． |
+| [PersistentZone](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/PersistentZone) | 指定座標に持続的な空間を作成し，進入・滞在・退出のタイミングでスキルを実行します． |
 
 ## Meta Mechanics
 特別な高度な機能を持ち、主に他のスキルを呼び出したり、変数を操作したりするために使用されます。
@@ -54,8 +54,8 @@ LifeMoreMythicMobsのWikiです．
 | [RemoveCustomAura](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/RemoveCustomAura) | lmmmで追加されたオーラを解除します |
 | [ChangeItemNBT](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/ChangeItemNBT) | ItemにNBTタグを追加します |
 | [GetItemNBT](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/GetItemNBT) | ItemのNBTタグを取得します |
-| [dispatchVariable](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/dispatchVariable) | 変数の値によって実行するスキルを動的に切り替えます． |
-| [callWithArgs](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/callWithArgs) | 指定したスキルに対して，引数を変数として渡しながら実行します． |
+| [DispatchVariable](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/dispatchVariable) | 変数の値によって実行するスキルを動的に切り替えます． |
+| [CallWithArgs](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/callWithArgs) | 指定したスキルに対して，引数を変数として渡しながら実行します． |
 
 ## Conditions
 具体的なConditionの記述法は[MythicMobs Wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions)を参照してください。
