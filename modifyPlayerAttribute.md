@@ -16,6 +16,22 @@
 | capAtZero | cap, c | 最終的な値が0未満にならないように保護する | true |
 | fixed     | fix, f       | `true`の場合、最終的な属性値が`amount`の値と一致するように変更します。`false`の場合は現在の値に加算します。 | false   |
 
+# Available Attribute Types
+`type`（または `t`, `attribute`）に指定できる主な属性名の一覧です。先頭の `GENERIC_` は省略可能です。
+
+| Attribute Type | Description |
+|:---|:---|
+| MAX_HEALTH | 最大体力 |
+| ATTACK_DAMAGE | 近接攻撃の基本ダメージ量 |
+| ATTACK_SPEED | 攻撃の速度 |
+| MOVEMENT_SPEED | 移動速度。パーセント指定（`-%`）での使用推奨 |
+| ARMOR | 防御力。ダメージを軽減する基本値 |
+| ARMOR_TOUGHNESS | 防御強度 |
+| KNOCKBACK_RESISTANCE | ノックバック耐性。1.0（100%）で完全にノックバックを無効化 |
+| LUCK | 幸運度 |
+| FLYING_SPEED | 飛行時の移動速度（パロットや蜂、クリエイティブ飛行など） |
+| JUMP_STRENGTH | 馬などのジャンプ力（特定のエンティティのみ有効） |
+
 # Examples
 > ターゲットの最大体力を10秒間（200Tick）、50に固定します
 ```yml
