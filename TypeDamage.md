@@ -12,12 +12,12 @@
 | preventKnockback | pkb, pk | trueの場合、ノックバックを発生させない | false |
 
 # Examples
-「fire」属性のダメージを与え、もし対象が「fire」属性に対するダメージ倍率Buffを持っていれば、その倍率を乗算して適用する例です。
+`FIRE`属性のダメージを与え、もし対象が`FIRE`性に対するダメージ倍率Buffを持っていれば、その倍率を乗算して適用する例です。
 
 ```yml
 Fire_Strike_Skill:
   Skills:
-    - tDamage{t=fire;a=20;i=true} @target
+    - tDamage{t=fire;a=20;ia=true} @target
 ```
 
 ## Aliases
