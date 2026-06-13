@@ -8,6 +8,7 @@ LifeMoreMythicMobsのWikiです．
 - [Mechanics](#mechanics)
 - [Meta Mechanics](#meta-mechanics)
 - [Conditions](#conditions)
+- [Targeters](#Targeters)
 - [Placeholders](#placeholders)
 
 # ページ一覧
@@ -74,6 +75,13 @@ LifeMoreMythicMobsのWikiです．
 | [varNotEquals](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/varNotEquals) | Meta | 指定した変数の値が一致「しない」ことを確認します。 |
 | [DayOfWeek](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/DayOfWeek) | Meta | 現在の曜日を確認します。 |
 | [realtime](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/realtime) | Meta | 現実世界の時刻を確認します。 |
+
+## Targeter
+具体的なTargeterの記述法は[MythicMobs Wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/Targeters)を参照してください。
+
+| Targeter | Type | Description |
+|:---|:---|:---|
+| @[Sphere](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/Sphere) | Multi-Location | 球状範囲をターゲットします |
 
 ## Placeholders
 具体的なPlaceholderの記述法は[MythicMobs Wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/Placeholders)を参照してください。
