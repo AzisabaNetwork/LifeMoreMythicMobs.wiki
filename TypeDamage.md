@@ -16,8 +16,8 @@
 
 ```yml
 Fire_Strike_Skill:
-  Skills:
-    - tDamage{t=fire;a=20;ia=true} @target
+ Skills:
+ - tDamage{t=fire;a=20;ia=true} @target
 ```
 
 ## Aliases
