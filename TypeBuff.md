@@ -17,9 +17,9 @@
 | onEndSkill | oe | 終了時に発動するスキル名 | なし |
 
 # Examples
-敵の受けるtype=FIREダメージを50%増やす
+敵の受けるtype=FIRE, WATERのダメージを50%増やす
 
 ```yml
 DEBUFF_FIRE:
  Skills:
- - typeBuff{aura=DEBUFF_FIRE;mods="damage +50%,speed +50%";d=200;ms=1}
+ - typeBuff{aura=DEBUFF_FIRE;mods="FIRE +50%,WATER +50%";d=200;ms=1}
