@@ -76,7 +76,7 @@ LifeMoreMythicMobsのWikiです．
 | [DayOfWeek](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/DayOfWeek) | Meta | 現在の曜日を確認します。 |
 | [realtime](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/realtime) | Meta | 現実世界の時刻を確認します。 |
 
-## Targeter
+## Targeters
 具体的なTargeterの記述法は[MythicMobs Wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/Targeters)を参照してください。
 
 | Targeter | Type | Description |
