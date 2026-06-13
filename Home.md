@@ -8,7 +8,7 @@ LifeMoreMythicMobsのWikiです．
 - [Mechanics](#mechanics)
 - [Meta Mechanics](#meta-mechanics)
 - [Conditions](#conditions)
-- [Targeters](#Targeters)
+- [Targeters](#targeters)
 - [Placeholders](#placeholders)
 
 # ページ一覧
