@@ -17,7 +17,7 @@
 | onEndSkill | oe | 終了時に発動するスキル名 | なし |
 
 # Examples
-敵の受けるtype=FIRE, WATERのダメージを50%増やす
+敵の受ける`type=FIRE, type=WATER`のダメージを50%増やす
 
 ```yml
 DEBUFF_FIRE:
