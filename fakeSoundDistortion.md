@@ -8,7 +8,7 @@
 | duration   | d       | サウンドを再生する秒数 | 20                     |
 | startPitch | sp      | 再生開始時のピッチ   | 2.0                    |
 | endPitch   | ep      | 再生終了時のピッチ   | 0.5                    |
-| volume     | v       | サウンドの怨霊     | 1.0                    |
+| volume     | v       | サウンドの音量     | 1.0                    |
 
 # Examples
 `block.note_block.chime`をなんかいい感じに流します．
