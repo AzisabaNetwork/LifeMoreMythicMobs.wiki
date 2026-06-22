@@ -35,7 +35,8 @@ LifeMoreMythicMobsのWikiです．
 | [ShapeRenderer](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/ShapeRenderer) | 数式や形状に基づいてパーティクルを瞬時に描画します。 |
 | [BouncingRaytrace](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/BouncingRaytrace) | ブロックに当たると反射し，エンティティに当たるとスキルを発動するレイキャストを射出します． |
 | [PersistentZone](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/PersistentZone) | 指定座標に持続的な空間を作成し，進入・滞在・退出のタイミングでスキルを実行します． |
-| [TypeBuff](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/TypeBuff) | tDamageで与える属性のバフ・デバフを行います |
+| [TypeBuff](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/TypeBuff) | 対象に与え、tDamageで与える属性のバフ・デバフを行います |
+| [TypeBuff](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/TypeOffensiveBuff) | 自分に与え、tDamageで与える属性のバフ・デバフを行います |
 | [TypeDamage](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/TypeDamage) | tBuffの効果を適用したい場合に使うdamageメカニックです |
 
 ## Meta Mechanics
