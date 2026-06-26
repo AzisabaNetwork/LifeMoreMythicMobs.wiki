@@ -60,6 +60,7 @@ LifeMoreMythicMobsのWikiです．
 | [GetItemNBT](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/GetItemNBT) | ItemのNBTタグを取得します |
 | [DispatchVariableSkill](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/DispatchVariableSkill) | 変数の値によって実行するスキルを動的に切り替えます． |
 | [CallWithArgs](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/callWithArgs) | 指定したスキルに対して，引数を変数として渡しながら実行します． |
+| [VariableCast](https://github.com/AzisabaNetwork/LifeMoreMythicMobs/wiki/VariableCast) | 指定した変数の値を、指定した数値型にキャストします． |
 
 ## Conditions
 具体的なConditionの記述法は[MythicMobs Wiki](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions)を参照してください。
